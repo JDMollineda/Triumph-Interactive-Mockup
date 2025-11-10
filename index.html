@@ -26,39 +26,39 @@
     <!-- main section -->
     <main class="container-fluid mb-5">
       <header class="row">
-        <div class="col-12 header-container">
+        <div class="col-12 header-container d-flex justify-content-around align-items-center">
           <img
             src="./assets/images/Frame 2430.png"
             alt="Rock Solid Christian Church Logo"
           />
-          <nav class="header__nav">
-            <ul>
+          <nav class="header__nav d-flex justify-content-between align-items-center" aria-label="Main navigation">
+            <ul class="header__nav-list d-flex justify-content-between align-items-center">
               <li>
-                <a href="#" class="header__nav-link header__nav-link--hidden">Plan a Visit</a>
+                <a href="#plan-visit" class="header__nav-link header__nav-link--hidden">Plan a Visit</a>
               </li>
               <li>
-                <a href="#" class="header__nav-link header__nav-link--hidden">Who We Are</a>
+                <a href="#who-we-are" class="header__nav-link header__nav-link--hidden">Who We Are</a>
               </li>
               <li>
-                <a href="#" class="header__nav-link header__nav-link--hidden">Connect</a>
+                <a href="#connect" class="header__nav-link header__nav-link--hidden">Connect</a>
               </li>
               <li>
-                <a href="#" class="header__nav-link header__nav-link--hidden">Ministries</a>
+                <a href="#ministries" class="header__nav-link header__nav-link--hidden">Ministries</a>
               </li>
               <li>
-                <a href="#" class="header__nav-link header__nav-link--hidden">Events</a>
+                <a href="#events" class="header__nav-link header__nav-link--hidden">Events</a>
               </li>
               <li>
-                <a href="#" class="header__nav-link header__nav-link--hidden">Media</a>
+                <a href="#media" class="header__nav-link header__nav-link--hidden">Media</a>
               </li>
-              <span>
-                <a href="#" class="header__nav-btn header__nav-btn--give header__nav-link--hidden">Give Online</a>
-              </span>
-              <span>
-                <button type="button" class="header__nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
-                  <span class="header__nav-toggle-line"></span>
-                  <span class="header__nav-toggle-line"></span>
-                  <span class="header__nav-toggle-line"></span>
+              <li>
+                <a href="#give" class="header__nav-btn header__nav-btn--give header__nav-link--hidden" aria-label="Make a donation online">Give Online</a>
+              </li>
+              <span class="header__nav-toggle-wrapper">
+                <button type="button" class="header__nav-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation menu">
+                  <span class="header__nav-toggle-line" aria-hidden="true"></span>
+                  <span class="header__nav-toggle-line" aria-hidden="true"></span>
+                  <span class="header__nav-toggle-line" aria-hidden="true"></span>
                 </button>
               </span>
             </ul>
@@ -66,165 +66,191 @@
           <div class="create-account">
             <img
               src="./assets/images/Frame.png"
-              alt="User Create Account Siloute"
+              alt="User Create Account Silhouette"
             />
             <a href="#" onclick="myModal.showModal()">Create Account</a>
           </div>
         </div>
       </header>
-      <div class="row">
-        <div class="col-12 hero">
-          <h1>We're Glad You're Here</h1>
-          <p>We are thriving and diverse community of real</p>
-          <p>people experiencing real life together.</p>
-
-          <div class="hero-call-to-action">
-            <button class="btn plan-visit-btn" type="button">
-              Plan a Visit
-            </button>
-            <button class="btn about-us-btn text-light" type="button">
-              About Us
-            </button>
+      <div class="row hero__container">
+        <section class="col-12 hero" aria-labelledby="hero-title">
+          <h1 id="hero-title" class="hero__title">We're Glad You're Here</h1>
+          <div class="hero__content">
+            <p>We are thriving and diverse community of real</p>
+            <p>people experiencing real life together.</p>
           </div>
-        </div>
+
+          <div class="hero__cta">
+            <a href="#plan-visit" class="btn hero__cta-btn hero__cta-btn--primary" onclick="myModal.showModal()" role="button">
+              Plan a Visit
+            </a>
+            <a href="#about" class="btn hero__cta-btn hero__cta-btn--secondary" role="button">
+              About Us
+            </a>
+          </div>
+        </section>
       </div>
       <div class="row">
-        <div class="col-12 counter-social-section">
-          <div></div>
-          <div class="counter">
-            <p>Next Service Starts in:</p>
-            <p>
-              <span id="hours">00</span>:<span id="minutes">00</span>:<span
-                id="seconds"
+        <div class="col-12 hero__footer">
+          <div class="hero__counter" aria-live="polite">
+            <p id="service-label">Next Service Starts in:</p>
+            <p aria-labelledby="service-label">
+              <span id="hours" aria-label="hours">00</span>:<span id="minutes" aria-label="minutes">00</span>:<span
+                id="seconds" aria-label="seconds"
                 >00</span
               >
             </p>
           </div>
-          <div class="social-icons">
-            <img
-              onclick="myModal.showModal()"
-              src="./assets/images/social-media-icons/facebook-f.png"
-              alt="Facebook Icon"
-            />
-            <img
-              onclick="myModal.showModal()"
-              src="./assets/images/social-media-icons/x-twitter 2.png"
-              alt="X-Twitter Icon"
-            />
-            <img
-              onclick="myModal.showModal()"
-              src="./assets/images/social-media-icons/instagram.png"
-              alt="Instagram Icon"
-            />
-            <img
-              onclick="myModal.showModal()"
-              src="./assets/images/social-media-icons/Youtube.png"
-              alt="YouTube Icon"
-            />
+          <nav class="hero__social" aria-label="Social media links">
+            <a href="#" class="hero__social-link" aria-label="Visit our Facebook page" onclick="myModal.showModal()">
+              <img src="./assets/images/social-media-icons/facebook-f.png" alt="" aria-hidden="true" class="hero__social-icon">
+            </a>
+            <a href="#" class="hero__social-link" aria-label="Follow us on X (formerly Twitter)" onclick="myModal.showModal()">
+              <img src="./assets/images/social-media-icons/x-twitter 2.png" alt="" aria-hidden="true" class="hero__social-icon">
+            </a>
+            <a href="#" class="hero__social-link" aria-label="Follow us on Instagram" onclick="myModal.showModal()">
+              <img src="./assets/images/social-media-icons/instagram.png" alt="" aria-hidden="true" class="hero__social-icon">
+            </a>
+            <a href="#" class="hero__social-link" aria-label="Subscribe to our YouTube channel" onclick="myModal.showModal()">
+              <img src="./assets/images/social-media-icons/Youtube.png" alt="" aria-hidden="true" class="hero__social-icon">
           </div>
         </div>
       </div>
     </main>
 
-    <!-- who we are -->
-    <section class="container mt-5 mb-5 welcome-container">
+    <!-- Who We Are Section -->
+    <section class="welcome container mt-5 mb-5" aria-labelledby="welcome-title" id="about">
       <div class="row">
         <div class="col-6">
-          <h2 class="text-muted welcome-heading fw-bold">
+          <h2 id="welcome-title" class="welcome__title text-muted fw-bold">
             WELCOME TO ROCK SOLID
           </h2>
-          <p class="text-dark fw-bold welcome-subheading">
-            Following the Holy Spirit. we exist to create a movement of
+          <p class="welcome__tagline text-dark fw-bold">
+            Following the Holy Spirit, we exist to create a movement of
             disciple-making disciples.
           </p>
         </div>
-        <div class="col-6 welcome-subheading-2-container">
-          <p class="text-muted welcome-subheading-2">
-            Rock Solid Church is committed to creating a movement of
-            disciple-making-men and women who reflect the diversity of our
-            community, lived out in authentic unit.
-          </p>
+        <div class="col-6">
+          <div class="welcome__content">
+            <p class="welcome__description text-muted">
+              Rock Solid Church is committed to creating a movement of
+              disciple-making men and women who reflect the diversity of our
+              community, lived out in authentic unity.
+            </p>
+          </div>
         </div>
       </div>
-      <img
-        src="./assets/images/{8D0FEE45-95AB-4F32-B2A3-D389CA42AA9C}.png"
-        alt="Jesus Christ in the Cross"
-      />
+      <figure class="welcome__figure row">
+        <img
+          src="./assets/images/{8D0FEE45-95AB-4F32-B2A3-D389CA42AA9C}.png"
+          alt="Illustration of Jesus Christ on the Cross symbolizing our faith and sacrifice"
+          class="welcome__image col-12"
+        />
+      </figure>
     </section>
 
-    <!-- our mission -->
-    <section class="container-fluid mission-container">
-      <div class="background-effect">
+    <!-- Mission and Gospel Section -->
+    <section class="mission container-fluid" aria-labelledby="mission-title">
+      <div class="mission__background">
         <div class="row mt-5">
-          <div class="col-12">
-            <div class="mission-box">
-              <h2 class="text-light text-center">Our Mission is Simple</h2>
-              <p class="text-center">
+          <div class="col-12 d-flex flex-column justify-content-center align-items-center">
+            <header class="mission__header">
+              <h2 id="mission-title" class="mission__title text-light text-center">Our Mission is Simple</h2>
+              <p class="mission__intro text-center">
                 <strong>The gospel is the good news of Jesus:</strong> That
                 Jesus lives a sinless life in my place, die the death that
               </p>
+            </header>
+            
+            <div class="mission__grid mt-5 d-flex justify-content-center align-items-center">
+              <article class="mission__card">
+                <img 
+                  src="./assets/images/image1-2.png" 
+                  alt="" 
+                  class="mission__card-icon"
+                  aria-hidden="true" 
+                />
+                <h3 class="mission__card-title text-dark text-center">Watch a Message</h3>
+                <p class="mission__card-description text-dark text-center">
+                   Catch up on the latest and past weekend services, messages,
+                  and artists, anywhere
+                </p>
+                <a href="#messages" class="mission__card-link">
+                  Catch Our Latest Message
+                  <span class="visually-hidden">- Watch our latest service recording</span>
+                </a>
+              </article>
+
+              <article class="mission__card">
+                <img 
+                  src="./assets/images/image1-4.png" 
+                  alt="" 
+                  class="mission__card-icon"
+                  aria-hidden="true" 
+                />
+                <h3 class="mission__card-title text-dark">Find a Location</h3>
+                <p class="mission__card-description text-dark text-center">
+                  Find the Rock Solid campus nearest to you and join our
+                  community in person
+                </p>
+                <a href="#locations" class="mission__card-link">
+                  Search Our Campuses
+                  <span class="visually-hidden">- Find a Rock Solid Church location near you</span>
+                </a>
+              </article>
+
+              <article class="mission__card">
+                <img 
+                  src="./assets/images/image1-7.png" 
+                  alt="" 
+                  class="mission__card-icon"
+                  aria-hidden="true" 
+                />
+                <h3 class="mission__card-title text-dark">Get Connected</h3>
+                <p class="mission__card-description text-dark text-center">
+                  Join our vibrant community and find your place in our
+                  ministry groups
+                </p>
+                <a href="#connect" class="mission__card-link">
+                  Get Connected
+                  <span class="visually-hidden">- Join our community groups and ministries</span>
+                </a>
+              </article>
             </div>
-            <div class="mission-cards mt-5">
-              <div class="card-box">
-                <img src="./assets/images/image1-2.png" alt="video-icon" />
-                <h4 class="text-dark">Watch a Message</h4>
-                <small class="text-dark text-center"
-                  >Catch up on the latest end past weekends service, messages,
-                  artist, anywhere</small
-                >
-                <p class="card-links">Catch Our Latest Message</p>
-              </div>
-              <div class="card-box">
-                <img src="./assets/images/image1-4.png" alt="pin-location-icon" />
-                <h4 class="text-dark">Find a Location</h4>
-                <small class="text-dark text-center"
-                  >Catch up on the latest end past weekends service, messages,
-                  artist, anywhere</small
-                >
-                <p class="card-links">Search Our Campuses</p>
-              </div>
-              <div class="card-box">
-                <img src="./assets/images/image1-7.png" alt="paper-message-icon" />
-                <h4 class="text-dark">Watch a Message</h4>
-                <small class="text-dark text-center"
-                  >Catch up on the latest end past weekends service, messages,
-                  artist, anywhere</small
-                >
-                <p class="card-links">Get Connected</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="row gospel-section d-flex justify-content-center mt-5">
-          <div class="gospel-child-container">
-            <div class="row">
-              <h6 class="text-uppercase">Gospel</h6>
-              <div class="col">
-                <div class="row">
-                  <div class="col">
-                    <p class="gospel-section-p fw-bolder gospel-section-p-1">
-                      The gospel is what should characterize us. It should be
-                      our identity: We are a gospel people.
-                    </p>
-                  </div>
-                  <div class="col d-flex justify-content-end">
-                    <p class="gospel-section-p">
-                      <strong>The gospel is the good news of Jesus:</strong>
-                      That Jesus lived a sinless life in my place, dies the
-                      death that I deserved, and rose to life again. And whoever
-                      believes in him has eternal life.
-                    </p>
+
+            <!-- Gospel Section -->
+            <div class="gospel mt-5" aria-labelledby="gospel-title">
+              <div class="gospel__container">
+                <header class="gospel__header">
+                  <h2 id="gospel-title" class="gospel__title text-uppercase text-start">Gospel</h2>
+                </header>
+                
+                <div class="gospel__content">
+                  <div class="row">
+                    <div class="col-md-6">
+                      <p class="gospel__statement fw-bolder">
+                        The gospel is what should characterize us. It should be
+                        our identity: We are a gospel people.
+                      </p>
+                    </div>
+                    <div class="col-md-6">
+                      <p class="gospel__description">
+                        <strong>The gospel is the good news of Jesus:</strong>
+                        That Jesus lived a sinless life in my place, died the
+                        death that I deserved, and rose to life again. And whoever
+                        believes in him has eternal life.
+                      </p>
+                    </div>
                   </div>
                 </div>
-              </div>
-              <div class="row mt-3">
-                <div class="col-12 d-flex justify-content-center">
+
+                <figure class="gospel__figure mt-4">
                   <img
-                    class="w-100"
+                    class="gospel__image w-100"
                     src="./assets/images/image1-79.png"
-                    alt="disciple-making"
+                    alt="Disciples gathering together, illustrating our community's commitment to sharing the gospel"
                   />
-                </div>
+                </figure>
               </div>
             </div>
           </div>
@@ -232,143 +258,314 @@
       </div>
     </section>
 
-    <!-- volunteer section -->
-    <section
-      class="container volunteer-section mt-5 d-flex flex-column justify-content-around align-items-center"
-    >
-      <span class="line-volunteer-one mb-5"></span>
-      <h2
-        class="text-uppercase text-dark text-center fw-bolder volunteer-heading mb-4"
-      >
-        <span class="text-brown">Rock solid church continues to hold out</span>
-        <span class="text-orange">love</span>
-        <span class="text-muted">and hope to the entire world.</span>
-      </h2>
-      <button type="button" class="btn volunteer-btn-visit mb-5">
-        Plan a Visit
-      </button>
-      <span class="line-volunteer-two"></span>
-      <img class="volunteer-image" src="./assets/images/image1-1.png" alt="volunteer-icon" />
-      <h3 class="text-brown fw-bold">Find a Place to Volunteer</h3>
-      <small class="text-muted text-center"
-        >Explore our ministries - find your place, growth in faith, and connect
-        with a vibrant community!</small
-      >
-    </section>
+    <!-- Volunteer Section -->
+    <section class="volunteer container" aria-labelledby="volunteer-heading">
+      <div class="volunteer__content">
+        <div class="volunteer__decorative-line volunteer__decorative-line--horizontal" aria-hidden="true"></div>
+        
+        <header class="volunteer__header">
+          <h2 id="volunteer-heading" class="volunteer__title text-uppercase text-center">
+            <span class="volunteer__title-main">Rock solid church continues to hold out</span>
+            <span class="volunteer__title-highlight">love</span>
+            <span class="volunteer__title-sub">and hope to the entire world.</span>
+          </h2>
 
-    <!-- carousel section -->
-    <section class="container mt-4 mb-5">
-      <div class="carousel-section">
-        <img src="./assets/images/Frame 1809.png" alt="Prayer & Care" />
-        <img src="./assets/images/Frame 1812.png" alt="Kids" />
-        <img src="./assets/images/Frame 1813.png" alt="Students" />
-        <img src="./assets/images/Frame 1808.png" alt="Worship" />
-        <img src="./assets/images/Frame 1810.png" alt="Men" />
-        <img src="./assets/images/Frame 1811.png" alt="Women" />
-        <img src="./assets/images/Frame 1814.png" alt="Small Groups" />
-      </div>
-    </section>
+          <a href="#plan-visit" class="btn volunteer__cta">
+            Plan a Visit
+          </a>
+        </header>
 
-    <!-- stories section-->
-    <section class="container-fluid stories-section mt-5">
-      <div class="row p-5">
-        <div class="col story-headings">
-          <h2>Saved Lives Are Changed Lives.</h2>
-          <p>
-            Feature stories about how Rock Solid Church is making a difference
-            in Our city
+        <div class="volunteer__decorative-line volunteer__decorative-line--vertical" aria-hidden="true"></div>
+
+        <div class="volunteer__info">
+          <img 
+            class="volunteer__icon" 
+            src="./assets/images/image1-1.png" 
+            alt="" 
+            aria-hidden="true"
+          />
+          <h3 class="volunteer__subtitle">Find a Place to Volunteer</h3>
+          <p class="volunteer__description">
+            Explore our ministries - find your place, grow in faith, and connect
+            with a vibrant community!
           </p>
-          <div class="button-container">
-            <button class="btn share-story-btn fw-bold" type="button">
-              Share Your Story
-            </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ministry Programs Section -->
+    <section class="programs container" aria-labelledby="programs-title">
+      <h2 id="programs-title" class="programs__title text-center mb-4">Our Ministries</h2>
+      
+      <!-- Swiper -->
+      <div class="programs__slider swiper">
+        <div class="swiper-wrapper">
+          <!-- Prayer & Care -->
+          <div class="swiper-slide programs__item">
+            <a href="#prayer-care" class="programs__link">
+              <figure class="programs__figure">
+                <img 
+                  src="./assets/images/Frame 1809.png" 
+                  alt="Prayer & Care Ministry - Supporting our community through prayer and pastoral care" 
+                  class="programs__image"
+                />
+                <figcaption class="programs__caption">Prayer & Care</figcaption>
+              </figure>
+            </a>
+          </div>
+
+          <!-- Kids Ministry -->
+          <div class="swiper-slide programs__item">
+            <a href="#kids" class="programs__link">
+              <figure class="programs__figure">
+                <img 
+                  src="./assets/images/Frame 1812.png" 
+                  alt="Kids Ministry - Nurturing faith in children through engaging activities and biblical teaching" 
+                  class="programs__image"
+                />
+                <figcaption class="programs__caption">Kids Ministry</figcaption>
+              </figure>
+            </a>
+          </div>
+
+          <!-- Student Ministry -->
+          <div class="swiper-slide programs__item">
+            <a href="#students" class="programs__link">
+              <figure class="programs__figure">
+                <img 
+                  src="./assets/images/Frame 1813.png" 
+                  alt="Student Ministry - Empowering youth to grow in their faith journey" 
+                  class="programs__image"
+                />
+                <figcaption class="programs__caption">Student Ministry</figcaption>
+              </figure>
+            </a>
+          </div>
+
+          <!-- Worship Ministry -->
+          <div class="swiper-slide programs__item">
+            <a href="#worship" class="programs__link">
+              <figure class="programs__figure">
+                <img 
+                  src="./assets/images/Frame 1808.png" 
+                  alt="Worship Ministry - Leading our congregation in praise and worship" 
+                  class="programs__image"
+                />
+                <figcaption class="programs__caption">Worship Ministry</figcaption>
+              </figure>
+            </a>
+          </div>
+
+          <!-- Men's Ministry -->
+          <div class="swiper-slide programs__item">
+            <a href="#mens" class="programs__link">
+              <figure class="programs__figure">
+                <img 
+                  src="./assets/images/Frame 1810.png" 
+                  alt="Men's Ministry - Building strong men of faith through fellowship and discipleship" 
+                  class="programs__image"
+                />
+                <figcaption class="programs__caption">Men's Ministry</figcaption>
+              </figure>
+            </a>
+          </div>
+
+          <!-- Women's Ministry -->
+          <div class="swiper-slide programs__item">
+            <a href="#womens" class="programs__link">
+              <figure class="programs__figure">
+                <img 
+                  src="./assets/images/Frame 1811.png" 
+                  alt="Women's Ministry - Encouraging and equipping women in their spiritual walk" 
+                  class="programs__image"
+                />
+                <figcaption class="programs__caption">Women's Ministry</figcaption>
+              </figure>
+            </a>
+          </div>
+
+          <!-- Small Groups -->
+          <div class="swiper-slide programs__item">
+            <a href="#small-groups" class="programs__link">
+              <figure class="programs__figure">
+                <img 
+                  src="./assets/images/Frame 1814.png" 
+                  alt="Small Groups - Growing together in community through Bible study and fellowship" 
+                  class="programs__image"
+                />
+                <figcaption class="programs__caption">Small Groups</figcaption>
+              </figure>
+            </a>
           </div>
         </div>
-        <div class="col story-content">
-          <div class="main-content me-4">
-            <img src="./assets/images/image (9).png" alt="Joshua's Road to Peace" />
-            <a href="">Joshua's Road to Peace</a>
+
+        <!-- Navigation -->
+        <div class="swiper-button-prev programs__nav programs__nav--prev"></div>
+        <div class="swiper-button-next programs__nav programs__nav--next"></div>
+        
+        <!-- Pagination -->
+        <div class="swiper-pagination programs__pagination"></div>
+      </div>
+    </section>
+
+    <!-- Stories Section -->
+    <section class="stories container-fluid" aria-labelledby="stories-title">
+      <div class="stories__container">
+        <div class="row p-5">
+          <div class="col-md-6">
+            <header class="stories__header">
+              <h2 id="stories-title" class="stories__title">Saved Lives Are Changed Lives.</h2>
+              <p class="stories__subtitle">
+                Feature stories about how Rock Solid Church is making a difference
+                in our city
+              </p>
+              <div class="stories__cta">
+                <a href="#share-story" class="btn stories__btn" role="button">
+                  Share Your Story
+                </a>
+              </div>
+            </header>
           </div>
-          <div class="secondary-content">
-            <div>
-              <img src="./assets/images/image (7).png" alt="By Any Means Necessary" />
-              <a href="">By Any Means Necessary</a>
-            </div>
-            <div>
-              <img src="./assets/images/image (8).png" alt="Holding on to Hope" />
-              <a href="">Holding on to Hope</a>
+
+          <div class="col-md-6">
+            <div class="stories__grid">
+              <article class="stories__feature">
+                <a href="#joshua-story" class="stories__link">
+                  <figure class="stories__figure">
+                    <img 
+                      src="./assets/images/image (9).png" 
+                      alt="" 
+                      class="stories__image"
+                    />
+                    <figcaption class="stories__caption">Joshua's Road to Peace</figcaption>
+                  </figure>
+                </a>
+              </article>
+
+              <div class="stories__secondary">
+                <article class="stories__item">
+                  <a href="#means-necessary" class="stories__link">
+                    <figure class="stories__figure">
+                      <img 
+                        src="./assets/images/image (7).png" 
+                        alt="" 
+                        class="stories__image"
+                      />
+                      <figcaption class="stories__caption">By Any Means Necessary</figcaption>
+                    </figure>
+                  </a>
+                </article>
+
+                <article class="stories__item">
+                  <a href="#holding-hope" class="stories__link">
+                    <figure class="stories__figure">
+                      <img 
+                        src="./assets/images/image (8).png" 
+                        alt="" 
+                        class="stories__image"
+                      />
+                      <figcaption class="stories__caption">Holding on to Hope</figcaption>
+                    </figure>
+                  </a>
+                </article>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- footer section -->
-    <div class="container mt-5 mb-5">
-      <div class="row mb-4">
-        <div class="col d-flex justify-content-end">
-          <button class="btn footer-plan-visit fw-semibold me-3" type="button">
+    <!-- Footer -->
+    <footer class="footer container" role="contentinfo">
+      <div class="footer__actions">
+        <div class="footer__buttons">
+          <a href="#plan-visit" class="btn footer__btn footer__btn--primary">
             PLAN A VISIT
-          </button>
-          <button class="btn btn-outline-dark footer-log-in" type="button">
+          </a>
+          <a href="#login" class="btn footer__btn footer__btn--secondary">
             Log in
-          </button>
+          </a>
         </div>
       </div>
-      <div class="row">
-        <div class="col contact-info">
-          <div class="logo-footer mb-4">
-            <img src="./assets/images/Frame 2429.png" alt="Rock Solid Christian Church Logo" />
-          </div>
-          <address>11340 W. Bell Road, Suite 200</address>
-          <address>Surprise, AZ 85378</address>
-          <p>(000) 000-0000</p>
-          <div class="footer-social-icons">
-            <img
-              src="./assets/images/social-media-icons/Group 1535.png"
-              alt="Facebook Icon"
-              onclick="myModal.showModal()"
+
+      <div class="footer__content">
+        <div class="footer__info">
+          <a href="/" class="footer__logo">
+            <img 
+              src="./assets/images/Frame 2429.png" 
+              alt="Rock Solid Christian Church"
+              class="footer__logo-image"
             />
-            <img
-              src="./assets/images/social-media-icons/Group 1533.png"
-              alt="X-Twitter Icon"
-              onclick="myModal.showModal()"
-            />
-            <img
-              src="./assets/images/social-media-icons/Group 1532.png"
-              alt="Instagram Icon"
-              onclick="myModal.showModal()"
-            />
-            <img
-              src="./assets/images/social-media-icons/Group 1531.png"
-              alt="YouTube Icon"
-              onclick="myModal.showModal()"
-            />
-          </div>
+          </a>
+
+          <address class="footer__address">
+            <p class="footer__address-line">11340 W. Bell Road, Suite 200</p>
+            <p class="footer__address-line">Surprise, AZ 85378</p>
+            <p class="footer__phone">(000) 000-0000</p>
+          </address>
+
+          <nav class="footer__social" aria-label="Social media links">
+            <a href="#facebook" class="footer__social-link" aria-label="Visit our Facebook page" onclick="myModal.showModal()">
+              <img 
+                src="./assets/images/social-media-icons/Group 1535.png" 
+                alt="" 
+                class="footer__social-icon"
+                aria-hidden="true"
+              />
+            </a>
+            <a href="#twitter" class="footer__social-link" aria-label="Follow us on X (formerly Twitter)" onclick="myModal.showModal()">
+              <img 
+                src="./assets/images/social-media-icons/Group 1533.png" 
+                alt="" 
+                class="footer__social-icon"
+                aria-hidden="true"
+              />
+            </a>
+            <a href="#instagram" class="footer__social-link" aria-label="Follow us on Instagram" onclick="myModal.showModal()">
+              <img 
+                src="./assets/images/social-media-icons/Group 1532.png" 
+                alt="" 
+                class="footer__social-icon"
+                aria-hidden="true"
+              />
+            </a>
+            <a href="#youtube" class="footer__social-link" aria-label="Subscribe to our YouTube channel" onclick="myModal.showModal()">
+              <img 
+                src="./assets/images/social-media-icons/Group 1531.png" 
+                alt="" 
+                class="footer__social-icon"
+                aria-hidden="true"
+              />
+            </a>
+          </nav>
         </div>
-        <div class="col">
-          <div class="row">
-            <div class="col quick-links-content">
-              <h5 class="text-uppercase text-muted">Quick Links</h5>
-              <a href="">About Rock Solid</a>
-              <a href="">Location</a>
-              <a href="">Events</a>
-              <a href="">Messages</a>
-              <a href="">Ministries</a>
-              <a href="">Serving</a>
-            </div>
-            <div class="col get-in-touch-content">
-              <h5 class="text-uppercase text-muted">Get in Touch</h5>
-              <a href="">Plan a Visit Request</a>
-              <a href="">Prayer</a>
-              <a href="">Get Help</a>
-              <a href="">Job Opening</a>
-              <a href="">Report an Issue</a>
-            </div>
-          </div>
+
+        <div class="footer__navigation">
+          <nav class="footer__links" aria-label="Quick links">
+            <h2 class="footer__heading">Quick Links</h2>
+            <ul class="footer__list">
+              <li><a href="#about" class="footer__link">About Rock Solid</a></li>
+              <li><a href="#location" class="footer__link">Location</a></li>
+              <li><a href="#events" class="footer__link">Events</a></li>
+              <li><a href="#messages" class="footer__link">Messages</a></li>
+              <li><a href="#ministries" class="footer__link">Ministries</a></li>
+              <li><a href="#serving" class="footer__link">Serving</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer__contact" aria-label="Contact links">
+            <h2 class="footer__heading">Get in Touch</h2>
+            <ul class="footer__list">
+              <li><a href="#plan-visit" class="footer__link">Plan a Visit Request</a></li>
+              <li><a href="#prayer" class="footer__link">Prayer</a></li>
+              <li><a href="#help" class="footer__link">Get Help</a></li>
+              <li><a href="#jobs" class="footer__link">Job Opening</a></li>
+              <li><a href="#report" class="footer__link">Report an Issue</a></li>
+            </ul>
+          </nav>
         </div>
       </div>
-    </div>
+    </footer>
 
     <!-- modal -->
     <dialog id="myModal" onclick="myModal.close()">
