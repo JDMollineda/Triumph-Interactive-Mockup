@@ -1,4 +1,3 @@
-
 const countdown = () => {
   const now = new Date();
   const targetDate = new Date(
@@ -40,7 +39,9 @@ const countdown = () => {
 const toggleNav = () => {
   const hamburger = document.querySelector(".header__nav-toggle");
   const nav = document.querySelector(".header__nav");
-  const navLinks = document.querySelectorAll(".header__nav-link--hidden, .header__nav-btn--give");
+  const navLinks = document.querySelectorAll(
+    ".header__nav-link--hidden, .header__nav-btn--give"
+  );
 
   if (!hamburger || !nav) return;
 
@@ -52,19 +53,19 @@ const toggleNav = () => {
   const isMobile = () => window.innerWidth <= 768;
 
   // Handle window resize
-  window.addEventListener('resize', () => {
+  window.addEventListener("resize", () => {
     if (!isMobile()) {
-      nav.classList.remove('active');
-      hamburger.classList.remove('rotate-90');
-      navLinks.forEach(item => item.classList.remove('hidden'));
+      nav.classList.remove("active");
+      hamburger.classList.remove("rotate-90");
+      navLinks.forEach((item) => item.classList.remove("hidden"));
       updateARIA(false);
     }
   });
 
   hamburger.addEventListener("click", () => {
     const isExpanded = nav.classList.toggle("bg-hide");
-    
-    navLinks.forEach(item => {
+
+    navLinks.forEach((item) => {
       item.classList.toggle("hidden");
     });
 
@@ -76,7 +77,7 @@ const toggleNav = () => {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && !nav.classList.contains("bg-hide")) {
       nav.classList.add("bg-hide");
-      navLinks.forEach(item => item.classList.add("hidden"));
+      navLinks.forEach((item) => item.classList.add("hidden"));
       hamburger.classList.remove("rotate-90");
       updateARIA(false);
     }
@@ -84,9 +85,13 @@ const toggleNav = () => {
 
   // Close menu when clicking outside
   document.addEventListener("click", (e) => {
-    if (!nav.contains(e.target) && !hamburger.contains(e.target) && !nav.classList.contains("bg-hide")) {
+    if (
+      !nav.contains(e.target) &&
+      !hamburger.contains(e.target) &&
+      !nav.classList.contains("bg-hide")
+    ) {
       nav.classList.add("bg-hide");
-      navLinks.forEach(item => item.classList.add("hidden"));
+      navLinks.forEach((item) => item.classList.add("hidden"));
       hamburger.classList.remove("rotate-90");
       updateARIA(false);
     }
@@ -120,27 +125,26 @@ const createAccount = () => {
         <button type="submit" class="btn btn-outline-light">Create Account</button>
         <button type="cancel" class="btn btn-outline-light">Cancel</button>
       </div>
-    `
+    `;
     modal.append(signUp);
     console.dir(modal);
   });
 };
 
-// Initialize Programs Carousel
 const initProgramsCarousel = () => {
   const isMobile = window.innerWidth <= 768;
-  const programsContainer = document.querySelector('.programs__slider');
-  
+  const programsContainer = document.querySelector(".programs__slider");
+
   if (isMobile) {
     // Convert to menu view on mobile
     if (programsContainer) {
-      programsContainer.classList.add('programs__menu');
-      programsContainer.classList.remove('swiper');
+      programsContainer.classList.add("programs__menu");
+      programsContainer.classList.remove("swiper");
     }
     return;
   }
 
-  const programsSwiper = new Swiper('.programs__slider', {
+  const programsSwiper = new Swiper(".programs__slider", {
     // Optional parameters
     slidesPerView: 1,
     spaceBetween: 20,
@@ -149,9 +153,9 @@ const initProgramsCarousel = () => {
     autoplay: {
       delay: 3000,
       disableOnInteraction: false,
-      pauseOnMouseEnter: true
+      pauseOnMouseEnter: true,
     },
-    
+
     // Responsive breakpoints
     breakpoints: {
       // when window width is >= 640px
@@ -170,25 +174,25 @@ const initProgramsCarousel = () => {
 
     // Navigation arrows
     navigation: {
-      nextEl: '.swiper-button-next',
-      prevEl: '.swiper-button-prev',
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
     },
 
     // Pagination
     pagination: {
-      el: '.swiper-pagination',
+      el: ".swiper-pagination",
       clickable: true,
     },
 
     // Accessibility
     a11y: {
-      prevSlideMessage: 'Previous ministry program',
-      nextSlideMessage: 'Next ministry program',
-      firstSlideMessage: 'This is the first ministry program',
-      lastSlideMessage: 'This is the last ministry program',
-      paginationBulletMessage: 'Go to ministry program {{index}}'
+      prevSlideMessage: "Previous ministry program",
+      nextSlideMessage: "Next ministry program",
+      firstSlideMessage: "This is the first ministry program",
+      lastSlideMessage: "This is the last ministry program",
+      paginationBulletMessage: "Go to ministry program {{index}}",
     },
-    
+
     // Enable keyboard control
     keyboard: {
       enabled: true,
@@ -202,12 +206,10 @@ const initProgramsCarousel = () => {
   });
 };
 
-// Initialize all components
 const initApp = () => {
   toggleNav();
   countdown();
   initProgramsCarousel();
 };
 
-// Start the application
 initApp();
